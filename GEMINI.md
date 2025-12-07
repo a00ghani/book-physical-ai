@@ -201,7 +201,8 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 - `.specify/memory/constitution.md` — Project principles
 - `specs/<feature>/spec.md` — Feature requirements
 - `specs/<feature>/plan.md` — Architecture decisions
-- `specs/<feature>/tasks.md` — Testable tasks with cases
+            └───tasks.md
+- `book-physical-ai/` — Docusaurus project for the textbook
 - `history/prompts/` — Prompt History Records
 - `history/adr/` — Architecture Decision Records
 - `.specify/` — SpecKit Plus templates and scripts
